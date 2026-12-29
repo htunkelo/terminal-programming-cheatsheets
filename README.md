@@ -17,6 +17,7 @@ My typical workspace is organized with zellij panes:
 - [`git_github_cheatsheet.md`](git_github_cheatsheet.md) - Git and GitHub CLI commands
 - [`lazyvim_cheatsheet.md`](lazyvim_cheatsheet.md) - LazyVim keybindings and commands
 - [`lazyvim_programming_workflows.md`](lazyvim_programming_workflows.md) - Programming workflows in LazyVim
+- [`omarchy_monitors_cheatsheet.md`](omarchy_monitors_cheatsheet.md) - Omarchy multi-monitor keybindings
 - [`ripgrep_fzf_cheatsheet.md`](ripgrep_fzf_cheatsheet.md) - Search tools and fuzzy finding
 
 ## Usage
